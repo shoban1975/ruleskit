@@ -1,0 +1,17 @@
+{
+  "name": "ruleskit",
+  "version": "0.1.0",
+  "description": "A lightweight JavaScript rule evaluation engine",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "jest --no-coverage",
+    "test:verbose": "jest --no-coverage --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
